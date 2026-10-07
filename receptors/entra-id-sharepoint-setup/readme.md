@@ -26,7 +26,7 @@ The script:
   | `Files.ReadWrite.All` | Look up folders and add the folder permission |
 
   Delegated permissions mean the script can never do more than your account already can.
-- **The application (client) ID** of the Entra ID app registration the receptor uses.
+- **The application (client) ID** of the Entra ID app registration the receptor uses. Find it in the Entra admin center under **App registrations** (or **Enterprise applications**) → the app → **Overview**. The all-zeros ID in the examples below is a placeholder; replace it with the ID from the tenant you're setting up.
 
 ## Usage
 

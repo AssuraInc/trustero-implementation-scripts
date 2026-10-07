@@ -12,7 +12,7 @@ param(
             $true
         })]
     [string]$SiteUrl,
-    [Parameter(Mandatory = $true, HelpMessage = "Enter the Application ID (e.g., 70d96320-e711-4e0e-94cf-53e43b557b0a) from the Azure AD App registration.")]
+    [Parameter(Mandatory = $true, HelpMessage = "Enter the Application (client) ID from the Entra ID app registration (e.g., 00000000-0000-0000-0000-000000000000).")]
     [ValidateScript({
             $guid = [guid]::Empty
             if (-not [guid]::TryParse($_, [ref]$guid)) { throw "AppId must be a GUID, e.g. 00000000-0000-0000-0000-000000000000." }
